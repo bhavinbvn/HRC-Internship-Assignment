@@ -1,0 +1,418 @@
+[
+  {
+    "id": "R-101",
+    "name": "Garden View Suite",
+    "category": "Suite",
+    "price": 22200.0,
+    "guests": 2,
+    "status": "Available"
+  },
+  {
+    "id": "R-102",
+    "name": "Classic Queen Room",
+    "price": 12950.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-103",
+    "name": "Classic Queen Room",
+    "price": 13413.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-104",
+    "name": "Classic Queen Room",
+    "price": 13875.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-105",
+    "name": "Classic Queen Room",
+    "price": 12488.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-106",
+    "name": "Classic Queen Room",
+    "price": 12950.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-107",
+    "name": "Classic Queen Room",
+    "price": 13413.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-108",
+    "name": "Classic Queen Room",
+    "price": 13875.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-109",
+    "name": "Classic Queen Room",
+    "price": 12488.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-110",
+    "name": "Classic Queen Room",
+    "price": 12950.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-201",
+    "name": "Classic Queen Room",
+    "price": 13413.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-202",
+    "name": "Classic Queen Room",
+    "price": 13875.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-203",
+    "name": "Classic Queen Room",
+    "price": 12488.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-204",
+    "name": "Deluxe King Room",
+    "category": "Deluxe",
+    "price": 17113.0,
+    "guests": 2,
+    "status": "Available"
+  },
+  {
+    "id": "R-205",
+    "name": "Classic Queen Room",
+    "price": 13413.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-206",
+    "name": "Classic Queen Room",
+    "price": 13875.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-207",
+    "name": "Classic Queen Room",
+    "price": 12488.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-208",
+    "name": "Classic Queen Room",
+    "price": 12950.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-209",
+    "name": "Classic Queen Room",
+    "price": 13413.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-210",
+    "name": "Classic Queen Room",
+    "price": 13875.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-301",
+    "name": "Classic Queen Room",
+    "price": 12488.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-302",
+    "name": "Classic Queen Room",
+    "price": 12950.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-303",
+    "name": "Classic Queen Room",
+    "price": 13413.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-304",
+    "name": "Classic Queen Room",
+    "price": 13875.0,
+    "guests": 2,
+    "category": "Standard",
+    "status": "Available"
+  },
+  {
+    "id": "R-305",
+    "name": "Cozy Twin Room",
+    "category": "Standard",
+    "price": 13413.0,
+    "guests": 2,
+    "status": "Available"
+  },
+  {
+    "id": "R-306",
+    "name": "Deluxe King Room",
+    "price": 17113.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-307",
+    "name": "Deluxe King Room",
+    "price": 18038.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-308",
+    "name": "Deluxe King Room",
+    "price": 18963.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-309",
+    "name": "Deluxe King Room",
+    "price": 16188.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-310",
+    "name": "Deluxe King Room",
+    "price": 17113.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-401",
+    "name": "Deluxe King Room",
+    "price": 18038.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-402",
+    "name": "Family Corner Suite",
+    "category": "Suite",
+    "price": 27288.0,
+    "guests": 4,
+    "status": "Available"
+  },
+  {
+    "id": "R-403",
+    "name": "Deluxe King Room",
+    "price": 16188.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-404",
+    "name": "Deluxe King Room",
+    "price": 17113.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-405",
+    "name": "Deluxe King Room",
+    "price": 18038.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-406",
+    "name": "Deluxe King Room",
+    "price": 18963.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-407",
+    "name": "Deluxe King Room",
+    "price": 16188.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-408",
+    "name": "Deluxe King Room",
+    "price": 17113.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-409",
+    "name": "Deluxe King Room",
+    "price": 18038.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-410",
+    "name": "Deluxe King Room",
+    "price": 18963.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-501",
+    "name": "Deluxe King Room",
+    "price": 16188.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-502",
+    "name": "Deluxe King Room",
+    "price": 17113.0,
+    "guests": 2,
+    "category": "Deluxe",
+    "status": "Available"
+  },
+  {
+    "id": "R-503",
+    "name": "Corner Suite",
+    "price": 24513.0,
+    "guests": 4,
+    "category": "Suite",
+    "status": "Available"
+  },
+  {
+    "id": "R-504",
+    "name": "Corner Suite",
+    "price": 25438.0,
+    "guests": 4,
+    "category": "Suite",
+    "status": "Available"
+  },
+  {
+    "id": "R-505",
+    "name": "Corner Suite",
+    "price": 26363.0,
+    "guests": 4,
+    "category": "Suite",
+    "status": "Available"
+  },
+  {
+    "id": "R-506",
+    "name": "Corner Suite",
+    "price": 22663.0,
+    "guests": 4,
+    "category": "Suite",
+    "status": "Available"
+  },
+  {
+    "id": "R-507",
+    "name": "Corner Suite",
+    "price": 23588.0,
+    "guests": 4,
+    "category": "Suite",
+    "status": "Available"
+  },
+  {
+    "id": "R-508",
+    "name": "Corner Suite",
+    "price": 24513.0,
+    "guests": 4,
+    "category": "Suite",
+    "status": "Available"
+  },
+  {
+    "id": "R-509",
+    "name": "Corner Suite",
+    "price": 25438.0,
+    "guests": 4,
+    "category": "Suite",
+    "status": "Available"
+  },
+  {
+    "id": "R-510",
+    "name": "Corner Suite",
+    "price": 26363.0,
+    "guests": 4,
+    "category": "Suite",
+    "status": "Available"
+  },
+  {
+    "id": "R-601",
+    "name": "Corner Suite",
+    "price": 22663.0,
+    "guests": 4,
+    "category": "Suite",
+    "status": "Available"
+  },
+  {
+    "id": "R-602",
+    "name": "Corner Suite",
+    "price": 23588.0,
+    "guests": 4,
+    "category": "Suite",
+    "status": "Available"
+  }
+]

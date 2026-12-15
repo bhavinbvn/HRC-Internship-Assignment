@@ -1,0 +1,8 @@
+{
+  "kpis": [
+    { "label": "Total orders", "value": "184", "note": "Today" },
+    { "label": "Active staff", "value": "12", "note": "On shift" },
+    { "label": "Pending orders", "value": "7", "note": "Open" }
+  ],
+  "chartTitle": "Weekly sales"
+}

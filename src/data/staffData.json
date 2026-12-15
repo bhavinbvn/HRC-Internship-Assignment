@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Jordan Lee", "role": "Manager", "status": "Active" },
+  { "id": 2, "name": "Sam Kim", "role": "Receptionist", "status": "Active" },
+  { "id": 3, "name": "Morgan Reed", "role": "Waiter", "status": "Active" },
+  { "id": 4, "name": "Aarav Sharma", "role": "Manager", "status": "Active" },
+  { "id": 5, "name": "Priya Patel", "role": "Receptionist", "status": "Active" },
+  { "id": 6, "name": "Rohan Mehta", "role": "Waiter", "status": "Active" },
+  { "id": 7, "name": "Ananya Shah", "role": "Waiter", "status": "Active" },
+  { "id": 8, "name": "Kabir Verma", "role": "Receptionist", "status": "Active" }
+]

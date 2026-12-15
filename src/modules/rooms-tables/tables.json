@@ -1,0 +1,147 @@
+[
+  {
+    "id": "T-01",
+    "area": "Window",
+    "seats": 2,
+    "status": "Available"
+  },
+  {
+    "id": "T-02",
+    "area": "Window",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-03",
+    "area": "Main hall",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-04",
+    "area": "Main hall",
+    "seats": 6,
+    "status": "Available"
+  },
+  {
+    "id": "T-05",
+    "area": "Patio",
+    "seats": 2,
+    "status": "Available"
+  },
+  {
+    "id": "T-06",
+    "area": "Patio",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-07",
+    "area": "Window",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-08",
+    "area": "Window",
+    "seats": 6,
+    "status": "Available"
+  },
+  {
+    "id": "T-09",
+    "area": "Main hall",
+    "seats": 2,
+    "status": "Available"
+  },
+  {
+    "id": "T-10",
+    "area": "Main hall",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-11",
+    "area": "Main hall",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-12",
+    "area": "Main hall",
+    "seats": 6,
+    "status": "Available"
+  },
+  {
+    "id": "T-13",
+    "area": "Main hall",
+    "seats": 2,
+    "status": "Available"
+  },
+  {
+    "id": "T-14",
+    "area": "Main hall",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-15",
+    "area": "Main hall",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-16",
+    "area": "Main hall",
+    "seats": 6,
+    "status": "Available"
+  },
+  {
+    "id": "T-17",
+    "area": "Main hall",
+    "seats": 2,
+    "status": "Available"
+  },
+  {
+    "id": "T-18",
+    "area": "Main hall",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-19",
+    "area": "Patio",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-20",
+    "area": "Patio",
+    "seats": 6,
+    "status": "Available"
+  },
+  {
+    "id": "T-21",
+    "area": "Patio",
+    "seats": 2,
+    "status": "Available"
+  },
+  {
+    "id": "T-22",
+    "area": "Patio",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-23",
+    "area": "Patio",
+    "seats": 4,
+    "status": "Available"
+  },
+  {
+    "id": "T-24",
+    "area": "Patio",
+    "seats": 6,
+    "status": "Available"
+  }
+]
+

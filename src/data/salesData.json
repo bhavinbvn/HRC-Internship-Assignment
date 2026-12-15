@@ -1,0 +1,10 @@
+[
+  { "id": "sample-1", "daysAgo": 6, "type": "Room", "reference": "Room 204", "amount": 1250, "note": "One night" },
+  { "id": "sample-2", "daysAgo": 6, "type": "Restaurant table", "reference": "Table 3", "amount": 900, "note": "Dinner" },
+  { "id": "sample-3", "daysAgo": 5, "type": "Room", "reference": "Room 108", "amount": 1840, "note": "One night" },
+  { "id": "sample-4", "daysAgo": 4, "type": "Restaurant table", "reference": "Table 6", "amount": 1320, "note": "Family meal" },
+  { "id": "sample-5", "daysAgo": 3, "type": "Room", "reference": "Room 302", "amount": 2150, "note": "One night" },
+  { "id": "sample-6", "daysAgo": 2, "type": "Restaurant table", "reference": "Table 2", "amount": 1680, "note": "Lunch" },
+  { "id": "sample-7", "daysAgo": 1, "type": "Room", "reference": "Room 211", "amount": 2750, "note": "Two nights" },
+  { "id": "sample-8", "daysAgo": 0, "type": "Restaurant table", "reference": "Table 5", "amount": 1950, "note": "Dinner" }
+]
